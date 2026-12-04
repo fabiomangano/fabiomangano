@@ -21,7 +21,7 @@ I believe good engineering is about **reducing complexity, making informed trade
 |---|---|---|
 | **[Criterion](https://github.com/itserr-resilience/wp3-sw-criterion)** | Professional cross-platform desktop application for scholarly text editing and critical editions. | Electron, React, TypeScript, Tiptap |
 | **[Workouts](https://github.com/fabiomangano/workouts)** | Offline-first fitness tracking application featuring local data persistence, data migrations and PWA lifecycle management. | React, TypeScript, IndexedDB, Vite |
-| **[Spamguard](https://github.com/fabiomangano/spam-guard)** | Full-stack email security application combining NLP, machine learning and LLM-based analysis. | React, NestJS, TypeScript |
+| **[Maillens](https://github.com/fabiomangano/spam-guard)** | Full-stack email security application combining NLP, machine learning and LLM-based analysis. | React, NestJS, TypeScript |
 
 ## Open Source
 
