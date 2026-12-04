@@ -31,16 +31,6 @@ Contributing to open-source software, with an interest in frontend infrastructur
 
 - [Design Angular Kit](https://github.com/italia/design-angular-kit) — [Contributions](https://github.com/italia/design-angular-kit/pulls?q=is%3Apr+author%3Afabiomangano)
 
-## Areas of Interest
-
-Beyond frontend engineering, I am currently expanding my expertise in:
-
-- Backend Engineering and Distributed Systems
-- Software Architecture
-- Cloud Computing
-- Applied AI Engineering
-- Product Engineering
-
 ## Contact
 
 Open to meaningful conversations, technical collaborations and professional opportunities.
