@@ -1,6 +1,6 @@
 # Fabio Mangano
 
-**Frontend Technical Lead | Software Engineer**
+**Frontend Technical Lead | Senior Software Engineer**
 
 I build **scalable frontend architectures** for complex applications, with a focus on software quality, developer experience and technical leadership.
 
