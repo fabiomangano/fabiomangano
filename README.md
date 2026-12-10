@@ -15,7 +15,7 @@ I believe good engineering is about **reducing complexity, making informed trade
 - **Software Architecture and System Design**
 - **Developer Experience**
 
-## Selected Projects
+## Side Projects
 
 | Project | Description | Stack |
 |---|---|---|
