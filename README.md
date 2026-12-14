@@ -28,6 +28,8 @@ I believe good engineering is about **reducing complexity, making informed trade
 I contribute to software projects with a focus on **frontend architecture, software quality and developer experience**.
 
 - **[Design Angular Kit](https://github.com/italia/design-angular-kit)** — Angular component library for the Italian public administration. [Contributions](https://github.com/italia/design-angular-kit/pulls?q=is%3Apr+author%3Afabiomangano)
+- **[Bootstrap Italia](https://github.com/italia/bootstrap-italia)** — Frontend toolkit for Italian public administration websites. [Scrollable modal height fix (PR #2103, open)](https://github.com/italia/bootstrap-italia/pull/2103)
+
 - **[Criterion](https://github.com/itserr-resilience/wp3-sw-criterion)** — Collaborative development of a cross-platform desktop application for scholarly research.
 
 ## Contact
